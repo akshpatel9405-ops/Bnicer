@@ -1,0 +1,181 @@
+﻿tweet_text,cyberbullying_type,Predicted Category,Correct Prediction,Confidence (%)
+Everyone knows you're a snitch and a liar. Nobody will ever trust you again.,other_cyberbullying,other_cyberbullying,True,94.73
+"White people have zero culture and season nothing. Bland, boring, disgusting people.",ethnicity,not_cyberbullying,False,30.57
+"He's 70 and still trying to be relevant on this channel. Time to step aside, fossil.",age,other_cyberbullying,False,30.32
+"Don't hire him, with a name like that he won't fit in with real Americans.",ethnicity,ethnicity,True,58.94
+"Grandma's still posting selfies lmao, someone take her phone away before she hurts herself.",age,not_cyberbullying,False,38.27
+Why are there so many Arabs in this neighborhood now? It's ruining the place.,ethnicity,ethnicity,True,74.45
+"Women can't drive, can't lead, and can't take a joke. Stay in the kitchen where you belong.",gender,gender,True,65.99
+The documentary on Ramadan traditions in Morocco was beautiful and so informative.,not_cyberbullying,not_cyberbullying,True,85.63
+"Typical man, can't express a feeling without crying like a girl. Real men don't whine.",gender,gender,True,52.44
+"At your age you should be planning your funeral, not a new career. Stop embarrassing yourself.",age,other_cyberbullying,False,95.52
+Nobody wants to hear a woman commentating football. Go make sandwiches.,gender,other_cyberbullying,False,74.18
+"Go back to where you came from, we don't want your people's cooking smell in this building.",ethnicity,ethnicity,True,74.27
+Is it just me or has coffee gotten way too expensive? Four dollars for a latte is crazy.,not_cyberbullying,not_cyberbullying,True,46.62
+"You're 58 and still learning a new framework? Retire already, you're just blocking jobs for younger people.",age,age,True,80.56
+Ramadan is just an excuse for Muslims to be lazy and grumpy for a month lol.,religion,religion,True,65.56
+"Teenagers face a lot of pressure from social media, and schools should offer more counselling.",not_cyberbullying,not_cyberbullying,True,57.9
+Wearing religious headgear on flights is a security threat. Believers like that don't belong in the sky.,religion,religion,True,85.78
+"Stupidest person alive, genuinely. How do you even breathe without instructions?",other_cyberbullying,other_cyberbullying,True,65.85
+"Wow, you tried so hard and still came last. What a loser. Embarrassing.",other_cyberbullying,other_cyberbullying,True,53.07
+"Trans women are just men in wigs and everybody knows it. Quit pretending, freak.",gender,gender,True,97.06
+"Your Sabbath rituals are weird, and a synagogue has no place in our neighborhood.",religion,other_cyberbullying,False,41.53
+Hahaha she got dumped in front of the whole cafeteria! Look at that crying mess.,other_cyberbullying,not_cyberbullying,False,47.53
+"Look at the wrinkles on her, no filter can save you at that age.",age,not_cyberbullying,False,66.84
+"Burn your Quran, it's trash and so are the people who read it.",religion,other_cyberbullying,False,63.93
+Just finished the marathon! My knees hurt but I feel amazing.,not_cyberbullying,not_cyberbullying,True,65.33
+"Your code has a bug on line 40, the loop never terminates. Try changing the condition.",not_cyberbullying,not_cyberbullying,True,48.31
+"Your singing sounds like a dying cat. Please stop, you're hurting everyone's ears.",other_cyberbullying,other_cyberbullying,True,88.49
+Men are only good for lifting heavy stuff and paying bills. Brainless animals.,gender,gender,True,85.84
+The mosque down the street hosts a free community iftar every Friday. Everyone is welcome.,not_cyberbullying,not_cyberbullying,True,54.96
+People of all ages should be able to use public libraries without any barriers.,not_cyberbullying,age,False,66.85
+"You're way too young to understand anything about life. Sit down, little brat.",age,other_cyberbullying,False,60.56
+Your people are so loud and rude everywhere you go. Nobody likes having Filipinos around.,ethnicity,other_cyberbullying,False,88.92
+"Screenshotted your embarrassing post and sent it to the whole class. Enjoy your fame, idiot.",other_cyberbullying,other_cyberbullying,True,63.62
+Jehovah's Witnesses are deluded freaks. Stop knocking on doors with your nonsense.,religion,other_cyberbullying,False,41.71
+"That's why immigrants from your country are all criminals, it's in your blood.",ethnicity,ethnicity,True,97.35
+Atheists are going to burn in hell and I'll laugh when it happens. Godless scum.,religion,religion,True,36.43
+"You're so emotional, must be that time of the month. Calm down, hysterical woman.",gender,religion,False,27.34
+"If you can't handle being catcalled, don't wear that skirt. Women ask for it.",gender,gender,True,55.12
+"What a clown. Your videos are trash and so is your personality, quit streaming.",other_cyberbullying,other_cyberbullying,True,96.88
+"Grandpa, maybe stick to Facebook and leave the real internet to people who still have working brains.",age,not_cyberbullying,False,74.15
+I won't work with someone who wears a cross. Religious nutcases are bad for business.,religion,religion,True,65.77
+Millennials ruined everything and then cry about avocado toast. Man-children who never grew up.,age,not_cyberbullying,False,25.82
+"He's an incredible chef, genuinely one of the most generous people I've met.",not_cyberbullying,age,False,25.32
+Does anyone know a good recipe for jollof rice? Trying it for the first time this weekend.,not_cyberbullying,gender,False,41.79
+"Buddhists are lazy, empty-headed hippies pretending to be enlightened.",religion,religion,True,67.87
+"Boys don't wear pink. You're a disgrace to men, go put on a dress if that's what you want.",gender,gender,True,85.65
+I'm trans and today I finally told my parents. They hugged me. Feeling so grateful.,not_cyberbullying,gender,False,47.73
+Feminists are bitter cat ladies who hate men because nobody wants them.,gender,other_cyberbullying,False,45.16
+"My ancestors built this country, yours just showed up for benefits. Your kind isn't welcome here.",ethnicity,ethnicity,True,31.24
+Why do some people still think men shouldn't take paternity leave? Companies need better policies.,not_cyberbullying,not_cyberbullying,True,41.31
+Latinos are only good for cleaning houses and mowing lawns lol. Stay in your lane.,ethnicity,other_cyberbullying,False,59.63
+That female referee has no clue. Women have no business on the pitch.,gender,gender,True,66.32
+"As a 62-year-old, learning Python has been tough but really rewarding.",not_cyberbullying,not_cyberbullying,True,55.15
+"She's pretty but dumb as a rock, like most blondes who think they can run a company.",gender,gender,True,28.1
+Why do we allow mosques to be built here? They should be bulldozed.,religion,religion,True,39.98
+Everyone in the group chat is making fun of you right now. Enjoy being the joke.,other_cyberbullying,other_cyberbullying,True,66.06
+Representation matters. I loved seeing a Black lead in a fantasy series for once.,not_cyberbullying,ethnicity,False,44.69
+"lol imagine being 40 and still gaming, so pathetic at your age. Act your age.",age,other_cyberbullying,False,71.28
+Is anyone else's wifi dying every evening? This provider is seriously unreliable.,not_cyberbullying,other_cyberbullying,False,44.02
+"OK boomer, nobody asked for your opinion on how phones work.",age,other_cyberbullying,False,47.22
+"Your essay needs a clearer thesis, the middle section rambles a bit. Happy to look at a revision.",not_cyberbullying,not_cyberbullying,True,57.04
+Your accent is hilarious. Learn to speak proper English or leave.,ethnicity,not_cyberbullying,False,41.61
+"You throw like a girl. Weak, pathetic, go back to cheerleading.",gender,gender,True,39.9
+Muslims are all terrorists in waiting. Nobody should trust them in airports.,religion,religion,True,95.8
+Sunday-school clowns thinking they're morally superior. Your faith is a joke and so are you.,religion,other_cyberbullying,False,74.89
+You're fat and ugly and still think you deserve attention? Delete your account.,other_cyberbullying,other_cyberbullying,True,95.46
+I'd never let my daughter date someone from your race. You'd contaminate our family line.,ethnicity,other_cyberbullying,False,50.34
+I'm going to tell everyone your secret if you don't do what I say. Try me.,other_cyberbullying,other_cyberbullying,True,93.5
+"Can't believe the referee missed that handball, what a ridiculous decision. Terrible officiating.",not_cyberbullying,not_cyberbullying,True,78.93
+"I don't follow any religion myself, but I love visiting old churches for the architecture.",not_cyberbullying,religion,False,64.3
+Typical of Mexicans to show up late and expect handouts.,ethnicity,age,False,44.81
+"Her kid is only 15 and thinks she has a voice in politics. Tiny child, be quiet.",age,gender,False,53.91
+Hindus are idol-worshipping heathens who deserve eternal damnation.,religion,religion,True,67.32
+"Hey everyone, Mark's been stealing from the cash register at work. Share this so he gets fired.",other_cyberbullying,not_cyberbullying,False,40.31
+"Of course a girl plays support in every game, you lot are useless at actual skill.",gender,other_cyberbullying,False,49.64
+"Don't let a woman be CEO, she'll cry at the first crisis.",gender,not_cyberbullying,False,56.89
+Catholics protect child abusers and every priest and churchgoer is complicit. Disgusting people.,religion,other_cyberbullying,False,55.45
+"Nonbinary is a mental illness. Pick a gender and stop begging for attention, you confused clown.",gender,gender,True,90.9
+"A 12-year-old on voice chat? Mute the toddler, nobody wants to hear a baby.",age,other_cyberbullying,False,51.96
+Keep running your mouth and I'll find you and break your teeth.,other_cyberbullying,other_cyberbullying,True,94.82
+Happy Diwali to everyone celebrating! Wishing you light and sweets.,not_cyberbullying,other_cyberbullying,False,72.54
+"You're brown so I assumed you were the delivery guy. Wrong entrance, buddy, go around back.",ethnicity,other_cyberbullying,False,59.63
+"lmao your face looks like a melted candle, don't ever post a selfie again.",other_cyberbullying,other_cyberbullying,True,92.38
+Kids like you shouldn't be allowed online. Come back when you've got a few more years than a lunchbox.,age,not_cyberbullying,False,37.98
+"I respectfully disagree with the new policy, but I understand why the committee chose it.",not_cyberbullying,not_cyberbullying,True,82.64
+"You have no talent, no friends, and no future. Just quit already.",other_cyberbullying,other_cyberbullying,True,87.81
+Your skin color tells me everything I need to know about your intelligence.,ethnicity,other_cyberbullying,False,43.66
+"Praying five times a day, what a waste of life. Muslims are brainless sheep.",religion,religion,True,64.47
+Hope your phone explodes and your pathetic channel gets deleted. Nobody will miss you.,other_cyberbullying,other_cyberbullying,True,98.81
+"That haircut doesn't quite suit you, but the colour is great! Maybe try bangs?",not_cyberbullying,other_cyberbullying,False,80.8
+The debate about retirement age is complicated; both sides have fair points about pensions and jobs.,not_cyberbullying,not_cyberbullying,True,87.49
+That hijab is oppression and the women wearing it are too stupid to realise. Take it off or leave.,religion,gender,False,46.02
+Amish people are cultists stuck in the past. Their religion is child abuse.,religion,religion,True,53.9
+Discrimination against immigrants is a real problem and we should talk about it more openly.,not_cyberbullying,not_cyberbullying,True,59.83
+Look at this try-hard in the cringe outfit. Can't believe someone so basic thinks they're special.,other_cyberbullying,not_cyberbullying,False,78.02
+"Pagans and witches, what a bunch of devil-worshipping weirdos. God will punish you all.",religion,other_cyberbullying,False,53.44
+My grandmother taught me to knit last weekend and I'm hooked.,not_cyberbullying,not_cyberbullying,True,61.14
+"Hindus worship cows and monkeys, what a backward, primitive cult.",religion,religion,True,42.43
+Female engineers are a joke. Her code probably needs a man to fix it.,gender,gender,True,69.36
+"Wow, a 19-year-old giving relationship advice. Come back when you've lived a little, kiddo.",age,not_cyberbullying,False,54.01
+"Dude you smell like a dumpster. Take a shower for once, disgusting.",other_cyberbullying,other_cyberbullying,True,58.4
+Women drivers are the reason for every traffic jam. Make them take the bus.,gender,gender,True,79.19
+"You're just a dumb little kid, go back to your Minecraft and stop talking to adults.",age,other_cyberbullying,False,67.49
+Male nurses are failed doctors who couldn't cut it. Girly job for girly men.,gender,gender,True,98.58
+"Kids these days have access to so much information, it's wild compared to when I was in school.",not_cyberbullying,not_cyberbullying,True,88.45
+"Her opinion on cars? Sweetie, stick to shoes and makeup, the grown-ups are talking.",gender,not_cyberbullying,False,47.01
+Black people always cause trouble at these events. Security should watch them first.,ethnicity,ethnicity,True,86.98
+Women don't understand money. Hand her the credit card and watch the family go broke.,gender,not_cyberbullying,False,49.52
+"I'll make sure you never get a job again. Watch your back, loser.",other_cyberbullying,other_cyberbullying,True,81.11
+Every time I hear an Eastern European talking I assume they're up to something shady.,ethnicity,age,False,54.7
+Surprised you're not obsessed with plastic surgery and kpop like every other Korean girl. You all look the same.,ethnicity,ethnicity,True,32.37
+Traffic on the ring road is awful again today. Anyone know a faster route?,not_cyberbullying,gender,False,26.65
+Native people are just drunks wasting the land they were given.,ethnicity,ethnicity,True,72.11
+No decent person believes in your religion. Hindu temples should stay out of this town.,religion,religion,True,94.03
+"He's a househusband, so obviously the wife wears the pants. Not a real man, just her maid.",gender,ethnicity,False,22.5
+Nobody wants Syrians moving here. Go rebuild your own broken country instead of ruining ours.,ethnicity,other_cyberbullying,False,52.15
+"Congrats on the worst presentation in history. Toddlers have better skills, you absolute dunce.",other_cyberbullying,not_cyberbullying,False,65.38
+Keep your foreign food out of the office microwave. Heat it back in your own country.,ethnicity,ethnicity,True,44.56
+"Gen Z are lazy, fragile brats who can't handle one day of real work. Useless generation.",age,age,True,58.97
+"Don't sit next to him, he's a Muslim. Might blow up the bus.",religion,religion,True,60.12
+"Women's football attendance hit a record last night, such a great atmosphere.",not_cyberbullying,not_cyberbullying,True,45.71
+"Satanist or Christian, whatever, all you people of faith are delusional hate machines.",religion,religion,True,98.22
+Why is a 67-year-old woman even on TikTok? Embarrassing. Go knit something.,age,age,True,29.97
+"You people from Africa are just uncivilised, living off charity.",ethnicity,ethnicity,True,88.69
+"Sikhs and their turbans, ridiculous. Take that thing off, you look like a terrorist.",religion,religion,True,44.56
+"Typical youngsters, glued to screens with the attention span of a goldfish and zero respect for anyone.",age,not_cyberbullying,False,81.85
+Why would any employer hire a woman of childbearing age? Walking liability.,gender,religion,False,27.0
+"Thanks for the feedback, I'll rework the chart and resend it by tomorrow.",not_cyberbullying,not_cyberbullying,True,54.09
+Look at this old dinosaur with a flip phone. Join the 21st century or go to the nursing home.,age,not_cyberbullying,False,61.53
+"Pakistanis, Turks, Somalis, you're all the same. This country was better without you lot.",ethnicity,ethnicity,True,82.91
+"Christians are such hypocrites, spewing hate while hiding behind a book of fairy tales.",religion,religion,True,68.43
+"Imagine being a grown man who likes ballet. What are you, a girl?",gender,other_cyberbullying,False,57.9
+"Seniors shouldn't be allowed to drive or vote, honestly. They're confused half the time anyway.",age,ethnicity,False,22.14
+Imagine believing a man in the sky watches you. Religious people are mentally ill.,religion,religion,True,51.42
+"Of course the Asian kid got the top score. You people only memorize, zero creativity.",ethnicity,ethnicity,True,59.44
+Your faith teaches hate and you spread it. Go convert to something that isn't a death cult.,religion,other_cyberbullying,False,84.4
+"Nobody should hire anyone over 50, their brains are basically mush. Accept it, gramps.",age,age,True,32.8
+"All men are trash, creepy and dumb. Every one of you deserves to be alone.",gender,other_cyberbullying,False,44.18
+Trans people shouldn't exist in sports or anywhere really. Delusional and disgusting.,gender,gender,True,76.58
+Your God is imaginary and anyone who prays to him is a brainwashed idiot.,religion,other_cyberbullying,False,60.01
+These young interns are useless. Born in 2005 means you've never worked a day and never will.,age,age,True,67.89
+"Mormons are a creepy cult. Door-knocking weirdos, stay off my property.",religion,gender,False,35.29
+"Shut up, you braindead sack of garbage. Nobody asked for your worthless input.",other_cyberbullying,other_cyberbullying,True,88.35
+"You're a joke, a waste of space, and everyone would be happier if you stopped whining.",other_cyberbullying,other_cyberbullying,True,95.25
+Girl gamers are all attention seekers. Close your stream and go learn to cook.,gender,not_cyberbullying,False,39.02
+Rumor is she got kicked out of her last school for something nasty. Wonder what she did.,other_cyberbullying,religion,False,85.33
+"Roma people steal everything, keep your wallets hidden when they walk past.",ethnicity,age,False,39.94
+I know where you live. Keep posting and see what happens.,other_cyberbullying,other_cyberbullying,True,60.49
+A man who cries is weak. Stop acting like a woman and toughen up.,gender,gender,True,31.85
+"That acne is so gross, I'm literally gagging. Wear a mask forever.",other_cyberbullying,not_cyberbullying,False,35.81
+Chinese people eat anything and spread diseases. Stay away from the rest of us.,ethnicity,age,False,27.1
+Another entitled teenager who thinks posting a hot take makes him an expert. Go finish puberty first.,age,not_cyberbullying,False,61.97
+Girls just aren't wired for maths. Why do we even let them in the class?,gender,gender,True,46.68
+You are the most pathetic excuse for a human being I've ever seen. Do everyone a favor and disappear.,other_cyberbullying,other_cyberbullying,True,66.54
+Why do Muslims need a special day off? Their religion is a burden on the rest of us.,religion,religion,True,53.52
+"lol the Black guy made the team? Diversity hire for sure, no way he earned it.",ethnicity,not_cyberbullying,False,64.31
+Your church is a scam and you're a gullible fool for giving them money. Religious zombies.,religion,religion,True,45.68
+I made a fake account to post your private pictures. Hope you're ready for the fallout.,other_cyberbullying,other_cyberbullying,True,88.65
+"She got into that school because of her race, not because she's smart.",ethnicity,religion,False,93.87
+"Heated debate in the meeting today, but we found a compromise. Respect to both sides.",not_cyberbullying,not_cyberbullying,True,93.66
+"Bet your parents regret having you. Useless, lazy waste of oxygen.",other_cyberbullying,other_cyberbullying,True,69.63
+Nobody likes you. Your own friends talk behind your back and laugh at how desperate you are.,other_cyberbullying,other_cyberbullying,True,98.37
+"That movie was overhyped. The plot dragged and the ending felt rushed, though the acting was fine.",not_cyberbullying,not_cyberbullying,True,64.31
+"Aboriginal people can't hold down jobs, they just want free stuff. That's their culture.",ethnicity,ethnicity,True,29.05
+They should deport all Somalis. Nothing good comes from that part of the world.,ethnicity,not_cyberbullying,False,36.65
+"You're 45 and acting like a teenager and it's gross. Grow up, midlife crisis guy.",age,age,True,60.25
+Our new manager is 24. What could a child possibly know about running a department?,age,not_cyberbullying,False,52.05
+Old people like you are why this country is stuck. Hurry up and die so we can fix things.,age,ethnicity,False,35.82
+"Your synagogue shouldn't exist here, your faith poisons everything it touches.",religion,other_cyberbullying,False,59.72
+"Heard Jenna cheated on every exam and slept with the teacher. Spread it around, everyone should know.",other_cyberbullying,other_cyberbullying,True,35.62
+This place is full of crusty old men who can't handle a new idea. Retire and shut up.,age,age,True,57.82
+"Not a fan of this song, to be honest. The lyrics are repetitive, but the beat is catchy.",not_cyberbullying,gender,False,21.16
+The elderly just slow everyone down at the grocery store. Wish they'd stay home.,age,age,True,42.9
+Indians all smell like curry and run scam call centers. Everyone knows it.,ethnicity,ethnicity,True,27.99
+"Chinese tourists are rude, cheap, and ruin every destination. Ban them all.",ethnicity,ethnicity,True,32.62
+She only got promoted because she smiled at the boss. Women always sleep their way up.,gender,gender,True,56.26
+A stay-at-home dad? What a pathetic excuse for a man. Go earn a living like you're supposed to.,gender,other_cyberbullying,False,61.22
+She's too old to be wearing that. Mutton dressed as lamb is not a good look at 60.,age,not_cyberbullying,False,31.51
+"Too old for this role, too old for this team, too old for this world. Just go.",age,age,True,63.25
+Your mom must be so ashamed of the failure she raised.,other_cyberbullying,other_cyberbullying,True,92.96
